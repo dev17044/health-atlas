@@ -1,0 +1,10 @@
+node_modules/
+fontend/node_modules/
+
+fontend/dist/
+fontend/.vite/
+
+.env
+fontend/.env
+
+*.log
